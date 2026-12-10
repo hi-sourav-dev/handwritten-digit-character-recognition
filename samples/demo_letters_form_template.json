@@ -1,0 +1,49 @@
+{
+  "form_name": "Demo application form",
+  "fields": [
+    {
+      "name": "first_name",
+      "type": "letters",
+      "max_len": 6,
+      "bbox": [
+        0.36545,
+        0.18065,
+        0.34909,
+        0.12903
+      ]
+    },
+    {
+      "name": "surname",
+      "type": "letters",
+      "max_len": 8,
+      "bbox": [
+        0.36545,
+        0.38871,
+        0.46182,
+        0.12903
+      ]
+    },
+    {
+      "name": "city",
+      "type": "letters",
+      "max_len": 7,
+      "bbox": [
+        0.36545,
+        0.59677,
+        0.40545,
+        0.12903
+      ]
+    },
+    {
+      "name": "code",
+      "type": "letters",
+      "max_len": 4,
+      "bbox": [
+        0.36545,
+        0.80484,
+        0.23636,
+        0.12903
+      ]
+    }
+  ]
+}

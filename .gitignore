@@ -1,0 +1,28 @@
+
+# Virtual Environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# Environment variables
+.env
+
+# Temporary files
+*.log
+.DS_Store
+
+# Generated outputs
+outputs/
+
+# Large datasets (if not intended for GitHub)
+data/

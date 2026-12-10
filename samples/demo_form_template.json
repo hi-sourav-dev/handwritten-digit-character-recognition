@@ -1,0 +1,49 @@
+{
+  "form_name": "Demo application form",
+  "fields": [
+    {
+      "name": "customer_id",
+      "type": "digits",
+      "max_len": 6,
+      "bbox": [
+        0.36545,
+        0.18065,
+        0.34909,
+        0.12903
+      ]
+    },
+    {
+      "name": "phone",
+      "type": "digits",
+      "max_len": 10,
+      "bbox": [
+        0.36545,
+        0.38871,
+        0.57455,
+        0.12903
+      ]
+    },
+    {
+      "name": "dob",
+      "type": "digits",
+      "max_len": 8,
+      "bbox": [
+        0.36545,
+        0.59677,
+        0.46182,
+        0.12903
+      ]
+    },
+    {
+      "name": "amount",
+      "type": "digits",
+      "max_len": 5,
+      "bbox": [
+        0.36545,
+        0.80484,
+        0.29273,
+        0.12903
+      ]
+    }
+  ]
+}
