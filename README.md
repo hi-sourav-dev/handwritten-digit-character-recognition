@@ -100,7 +100,7 @@ Field values with low confidence or a wrong character count are flagged `needs_r
 | `torch` install is slow/large | Install CPU build: `pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu` |
 | Windows: DataLoader hangs | keep `--workers 0` (default) |
 
-## 10. How it works (for your report)
+## 10. How it works
 1. **Pre-processing** – grayscale → ensure dark-ink polarity → denoise (median) → background/shadow normalisation (morphological closing + division) → binarization → small-speck removal → (optional) line removal & deskew.
 2. **Segmentation** – 8-connected components; fragments merged by horizontal overlap; optional projection-valley splitting; lines clustered by vertical centre; reading-order sort; each glyph scaled to 20 px and centred by centre-of-mass inside 28×28 (identical to MNIST preparation, which is what makes the classifier work on real scans).
 3. **Classification** – CNN (Conv-BN-ReLU ×6, 3 max-pools, FC-256, dropout) trained with random affine augmentation, label smoothing, AdamW + OneCycle schedule.
